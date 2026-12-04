@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e296-hypothesis-pinning-2026-11-25": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e296-hypothesis-pinning-2026-11-25/",
+   "decision_id": "fd_398e114a907d47c4b84b5d0c",
+   "ip_flagged": 0,
+   "merkle_root": "b1e2e063c938ea35d32a0c39f0f22b6f40d2b78b16ae1591f34b9344a0636ebd",
+   "seal_label": "OMEGA-000000255",
+   "seal_number": 255,
+   "sealed_at": "2026-11-25T16:30:19Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e296_offline.py: exit 0 \u00b7 {\"schema\": \"cain42.e296.verify.v1\", \"checks\": 40, \"passed\": 40, \"failed\": [], \"verdict\": \"HYPOTHESIS_SPACE_PINNING_SUPPORTED\"}"
+  }
+ }
+}
